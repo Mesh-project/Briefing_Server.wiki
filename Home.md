@@ -11,4 +11,4 @@ BASE_URL: http://52.79.55.149:8080/
   - [분석](https://github.com/Mesh-project/Briefing_Server/wiki/%EB%B6%84%EC%84%9D)
   - [댓글 분석]()
 - 마이페이지
-  - [히스토리]()
+  - [히스토리](https://github.com/Mesh-project/Briefing_Server/wiki/%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC)
