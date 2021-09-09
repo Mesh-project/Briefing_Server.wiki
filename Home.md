@@ -2,7 +2,7 @@
 
 <u></u>
 
-BASE_URL: http://52.79.55.149:8080/
+BASE_URL: http://54.180.138.216:8080/
 
 - 회원가입 / 로그인
   - [회원가입](https://github.com/Mesh-project/Briefing_Server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
